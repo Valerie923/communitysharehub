@@ -1,0 +1,74 @@
+[
+    {
+        "donation_id": "donation_2",
+        "user_id": "user_18",
+        "category": "Food",
+        "description": "sdf",
+        "condition": "fair",
+        "quantity": 1,
+        "expiry_date": "2025-11-29",
+        "status": "available",
+        "created_at": "2025-11-29T20:26:10.630933",
+        "claimed_by": null
+    },
+    {
+        "donation_id": "donation_2",
+        "user_id": "user_19",
+        "category": "Furniture",
+        "description": "sofa",
+        "condition": "poor",
+        "quantity": 1,
+        "expiry_date": null,
+        "status": "available",
+        "created_at": "2025-11-29T20:26:58.781141",
+        "claimed_by": null
+    },
+    {
+        "donation_id": "donation_1",
+        "user_id": "user_1",
+        "category": "Clothing",
+        "description": "Red polo shirt, size L",
+        "condition": "good",
+        "quantity": 1,
+        "expiry_date": null,
+        "status": "available",
+        "created_at": "2025-11-29T23:08:40.140611",
+        "claimed_by": null
+    },
+    {
+        "donation_id": "donation_2",
+        "user_id": "user_1",
+        "category": "Clothing",
+        "description": "Red polo shirt, size L",
+        "condition": "good",
+        "quantity": 1,
+        "expiry_date": null,
+        "status": "available",
+        "created_at": "2025-11-29T23:09:57.838683",
+        "claimed_by": null
+    },
+    {
+        "donation_id": "donation_1",
+        "user_id": "user_3",
+        "category": "Clothing",
+        "description": "men's shirt",
+        "condition": "good",
+        "quantity": 1,
+        "expiry_date": null,
+        "status": "available",
+        "created_at": "2025-11-29T23:14:36.113249",
+        "claimed_by": null
+    },
+    {
+        "donation_id": "donation_1",
+        "user_id": "user_5",
+        "category": "Books",
+        "description": "english book",
+        "condition": "fair",
+        "quantity": 1,
+        "expiry_date": null,
+        "status": "available",
+        "created_at": "2025-11-29T23:23:42.155549",
+        "claimed_by": null
+    }
+]
